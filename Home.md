@@ -1,1 +1,6 @@
-Welcome to the LyraAndroid wiki!
+Welcome to the **LyraAndroid** wiki!
+
+[Creating Lyra files using the LyraCodec utility](https://github.com/AudioBookTech/LyraAndroid/wiki/Creating-Lyra-files-using-the-LyraCodec-utility)
+
+[Playing Lyra files using the LyraPlayer app for Android 10 and later](https://github.com/AudioBookTech/LyraAndroid/wiki/Playing-Lyra-files-using-the-LyraPlayer-app-for--Android--10-and-later)
+
