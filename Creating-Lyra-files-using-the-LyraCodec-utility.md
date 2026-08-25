@@ -7,13 +7,16 @@ The first time you launch the app after installing it, you must specify **Operat
 Select **Operating mode**:
 <picture> <img src="https://store-images.s-microsoft.com/image/apps.41653.13878936191332697.b2288332-810c-41ba-b89c-f43929446b8d.7ee12caf-2fb6-421a-aacd-57d7e84d553e"> </picture>
 
+> [!IMPORTANT]
+>**WAV** files must be in the following format: **Mono**, Sample Rate **16000 Hz**, Encoding **Signed 16 bit PCM**.
+
 Select **Audio Quality**:
 <picture> <img src="https://store-images.s-microsoft.com/image/apps.5942.13878936191332697.b2288332-810c-41ba-b89c-f43929446b8d.c99ed30b-ea1a-4e35-9146-cf7ebf3c5d82"> </picture>
 
 Select a folder with **WAV** files:
 <picture> <img src="https://store-images.s-microsoft.com/image/apps.22476.13878936191332697.b2288332-810c-41ba-b89c-f43929446b8d.e993a4d5-94c4-4c01-9997-2413c22842bf"> </picture>
 
-With these settings, the utility converts all **WAV** files in the selected folder to Lyra files. If you check the “Include subfolders” box, the utility will also convert all **WAV** files in all subfolders of the selected folder to **Lyra** files.
+With these settings, the utility converts all **WAV** files in the selected folder to **Lyra** files. If you check the “Include subfolders” box, the utility will also convert all **WAV** files in all subfolders of the selected folder to **Lyra** files.
 
 Set checkbox **Include subfolders**:
 <picture> <img src="https://store-images.s-microsoft.com/image/apps.25790.13878936191332697.b2288332-810c-41ba-b89c-f43929446b8d.1c86443a-ea48-4235-9022-2510301551d6"> </picture>
@@ -24,5 +27,8 @@ Set checkbox **Include subfolders**:
 
 The conversion process will be displayed using a progress bar and a status bar:
 <picture> <img src="https://store-images.s-microsoft.com/image/apps.55989.13878936191332697.b2288332-810c-41ba-b89c-f43929446b8d.d29e5d75-7c92-4236-a1c0-fdbfc58b855e"> </picture>
+
+> [!CAUTION]
+> When converting **MP3** files to **Lyra** files, a temporary **WAV** file is created. Do not convert **MP3** files in folders located on **SSD** drives, as this will significantly shorten their lifespan.
 
 
