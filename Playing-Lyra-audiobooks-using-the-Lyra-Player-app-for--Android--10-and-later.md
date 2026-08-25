@@ -1,4 +1,4 @@
-The [Lyra Player](https://play.google.com/store/apps/details?id=com.KonstantinShramko.LyraPlayer) is an app for Android 10 and later. This app is designed to play [Lyra](https://github.com/AudioBookTech/LyraAndroid/wiki/Creating-Lyra-files-using-the-LyraCodec-utility) files.
+The [Lyra Player](https://play.google.com/store/apps/details?id=com.KonstantinShramko.LyraPlayer) is an app for Android 10 and later. This app is designed to play [Lyra](https://github.com/AudioBookTech/LyraAndroid/wiki/Creating-Lyra-files-using-the-LyraCodec-utility) audiobooks.
 
 Let's take a look at this app.
 
