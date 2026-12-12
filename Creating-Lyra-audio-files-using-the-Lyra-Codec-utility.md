@@ -23,7 +23,9 @@ Set checkbox **Include subfolders**:
 
 **Lyra** files will be located in the selected folder and in all subfolders of that folder if the “Include subfolders” checkbox has been selected. The prefix **Q1_**, **Q2_**, or **Q3_** will be added to the name of the original **WAV** file to generate the **Lyra** file name.
 > [!CAUTION]
-> The prefixes Q1_, Q2_, or Q3_ are required for the [LyraPlayer](https://play.google.com/store/apps/details?id=com.KonstantinShramko.LyraPlayer) app to work properly. Do not delete or move these prefixes from the names of Lyra files.
+> LyraCodec_1.0.3.0_x64 and later:
+Silence encoding has been added to .lyra files, increasing the compression ratio for audiobooks by 20%.
+With the transition to the Google Lyra SE (Silence Encoding) format, the use of Q1_/Q2_/Q3_ prefixes is no longer required for the decoder to function; the first SEF (Silence Encoding Frame) in a .lyra file now explicitly communicates the bitrate to the player!
 
 The conversion process will be displayed using a progress bar and a status bar:
 <picture> <img src="https://store-images.s-microsoft.com/image/apps.55989.13878936191332697.b2288332-810c-41ba-b89c-f43929446b8d.d29e5d75-7c92-4236-a1c0-fdbfc58b855e"> </picture>
